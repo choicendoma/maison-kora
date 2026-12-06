@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MAISON KORA — Bespoke garment design, personal wardrobe styling, and red-carpet curation across Lagos, Ibadan, and virtual consultations worldwide."
+    />
+    <title>MAISON KORA | Bespoke Fashion Design &amp; Personal Styling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              petal: "#FFF0F5",
+              pastel: "#FFE4EE",
+              plum: "#2D1322",
+              mauve: "#633B50",
+              magenta: "#D81B60",
+              berry: "#AD1457",
+              blush: "#F4C2D7",
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+              sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              editorial: "0 24px 60px -15px rgba(45, 19, 34, 0.10)",
+              card: "0 12px 32px -10px rgba(45, 19, 34, 0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="antialiased selection:bg-magenta selection:text-white">
+    <!-- Sticky Navigation -->
+    <header
+      class="glass-nav fixed top-0 inset-x-0 z-40 transition-all duration-300"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between"
+      >
+        <a
+          href="#top"
+          class="flex items-center gap-3 group"
+          aria-label="MAISON KORA Home"
+        >
+          <span
+            class="w-9 h-9 rounded-full bg-plum text-petal flex items-center justify-center font-serif text-lg tracking-widest group-hover:bg-magenta transition-colors"
+            >MK</span
+          >
+          <div class="leading-tight">
+            <span
+              class="block font-serif text-2xl tracking-[0.18em] font-semibold text-plum"
+              >MAISON KORA</span
+            >
+            <span
+              class="block text-[10px] uppercase tracking-[0.28em] text-mauve"
+              >Design &amp; Styling Atelier</span
+            >
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav
+          class="hidden md:flex items-center gap-9 text-sm font-medium text-mauve"
+          aria-label="Primary Navigation"
+        >
+          <a href="#philosophy" class="hover:text-magenta transition-colors"
+            >Philosophy</a
+          >
+          <a href="#services" class="hover:text-magenta transition-colors"
+            >Services</a
+          >
+          <a href="#lookbook" class="hover:text-magenta transition-colors"
+            >Lookbook</a
+          >
+          <a href="#process" class="hover:text-magenta transition-colors"
+            >Process</a
+          >
+          <a href="#stories" class="hover:text-magenta transition-colors"
+            >Client Stories</a
+          >
+        </nav>
+
+        <div class="hidden md:flex items-center gap-4">
+          <a
+            href="#book"
+            class="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-magenta text-white text-xs uppercase tracking-[0.18em] font-semibold hover:bg-berry transition-all shadow-sm"
+          >
+            Book Styling
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          class="md:hidden p-2 rounded-lg text-plum hover:bg-pastel focus:outline-none focus:ring-2 focus:ring-magenta"
+          aria-label="Open Navigation Menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M4 7h16M4 12h16M4 17h16"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobileDrawer"
+        class="hidden md:hidden bg-petal border-b border-blush px-6 pt-3 pb-7 space-y-4"
+      >
+        <nav class="flex flex-col space-y-3 text-base font-medium text-plum">
+          <a
+            href="#philosophy"
+            class="mobile-nav-link py-1.5 hover:text-magenta"
+            >Philosophy</a
+          >
+          <a href="#services" class="mobile-nav-link py-1.5 hover:text-magenta"
+            >Services</a
+          >
+          <a href="#lookbook" class="mobile-nav-link py-1.5 hover:text-magenta"
+            >Lookbook</a
+          >
+          <a href="#process" class="mobile-nav-link py-1.5 hover:text-magenta"
+            >Process</a
+          >
+          <a href="#stories" class="mobile-nav-link py-1.5 hover:text-magenta"
+            >Client Stories</a
+          >
+        </nav>
+        <a
+          href="#book"
+          class="mobile-nav-link block w-full text-center py-3 rounded-full bg-magenta text-white text-xs uppercase tracking-[0.2em] font-semibold"
+        >
+          Book a Private Consultation
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="top" class="pt-28 pb-20 lg:pt-36 lg:pb-28">
+      <section class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-6 space-y-7 fade-in-up visible">
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-pastel border border-blush text-xs uppercase tracking-[0.22em] text-berry font-semibold"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-magenta"></span>
+              Lagos &bull; Ibadan &bull; Virtual Worldwide
+            </div>
+
+            <h1
+              class="text-5xl sm:text-6xl lg:text-[4.25rem] font-semibold leading-[1.06] tracking-tight text-plum"
+            >
+              Bespoke Garments,
+              <span class="italic font-normal text-magenta"
+                >Thoughtfully Styled</span
+              >
+              Around You.
+            </h1>
+
+            <p class="text-base sm:text-lg text-mauve leading-relaxed max-w-xl">
+              At <strong class="text-plum font-semibold">MAISON KORA</strong>,
+              we bridge architectural custom tailoring with intimate personal
+              wardrobe styling—crafting signature pieces and complete looks
+              tailored to your silhouette, lifestyle, and presence.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#book"
+                class="px-8 py-4 rounded-full bg-magenta text-white text-xs uppercase tracking-[0.2em] font-semibold hover:bg-berry transition-all shadow-editorial"
+              >
+                Schedule Consultation
+              </a>
+              <a
+                href="#lookbook"
+                class="px-8 py-4 rounded-full bg-white text-plum border border-blush text-xs uppercase tracking-[0.2em] font-semibold hover:border-magenta hover:text-magenta transition-all"
+              >
+                Explore Lookbook
+              </a>
+            </div>
+
+            <!-- Atelier Metrics -->
+            <div
+              class="grid grid-cols-3 gap-6 pt-6 border-t border-blush max-w-lg"
+            >
+              <div>
+                <p class="font-serif text-3xl font-semibold text-plum">420+</p>
+                <p class="text-xs text-mauve mt-0.5">Bespoke Commissions</p>
+              </div>
+              <div>
+                <p class="font-serif text-3xl font-semibold text-plum">98%</p>
+                <p class="text-xs text-mauve mt-0.5">First-Fitting Precision</p>
+              </div>
+              <div>
+                <p class="font-serif text-3xl font-semibold text-plum">
+                  3 Cities
+                </p>
+                <p class="text-xs text-mauve mt-0.5">
+                  Private Studio &amp; Virtual
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual Editorial Frame -->
+          <div class="lg:col-span-6 relative fade-in-up visible">
+            <div
+              class="relative rounded-[2rem] overflow-hidden bg-pastel p-3 sm:p-4 border border-blush shadow-editorial"
+            >
+              <div
+                class="relative aspect-[4/5] rounded-[1.5rem] overflow-hidden"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85"
+                  alt="Editorial portrait of a woman styled in a bespoke structured coat by Maison Kora"
+                  class="w-full h-full object-cover"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-plum/60 via-transparent to-transparent"
+                ></div>
+                <div
+                  class="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white"
+                >
+                  <div>
+                    <p
+                      class="text-[11px] uppercase tracking-[0.25em] text-petal/90"
+                    >
+                      Collection 04 &mdash; Rose Atelier
+                    </p>
+                    <p class="font-serif text-2xl mt-1">
+                      The Sculpted Silk Trench &amp; Drape
+                    </p>
+                  </div>
+                  <span
+                    class="px-3.5 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-medium"
+                    >Custom Cut</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Styling Note Card -->
+            <div
+              class="hidden sm:block absolute -bottom-6 -left-6 bg-white border border-blush rounded-2xl p-5 shadow-card max-w-xs"
+            >
+              <p
+                class="text-[11px] uppercase tracking-[0.2em] text-magenta font-semibold"
+              >
+                1-on-1 Wardrobe Direction
+              </p>
+              <p class="font-serif text-lg text-plum mt-1 leading-snug">
+                &ldquo;Every piece is cut from scratch and paired into three
+                effortless day-to-evening outfits.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Philosophy Section -->
+      <section
+        id="philosophy"
+        class="py-20 lg:py-28 mt-12 bg-pastel/75 border-y border-blush"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 fade-in-up">
+              <div
+                class="rounded-[1.75rem] overflow-hidden border border-blush bg-white p-3 shadow-card"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1000&q=85"
+                  alt="Luxury textiles, color swatches, and tailoring shears inside Maison Kora studio"
+                  class="w-full aspect-[4/4] object-cover rounded-[1.25rem]"
+                />
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 space-y-6 fade-in-up">
+              <p
+                class="text-xs uppercase tracking-[0.26em] text-magenta font-semibold"
+              >
+                Our Design &amp; Styling Philosophy
+              </p>
+              <h2
+                class="text-4xl sm:text-5xl font-semibold text-plum leading-tight"
+              >
+                Great clothes shouldn&rsquo;t ask you to change your body. They
+                should celebrate your posture, rhythm, and story.
+              </h2>
+              <p class="text-mauve text-base sm:text-lg leading-relaxed">
+                Most fashion houses stop once the zipper is sewn. At
+                <strong class="text-plum">MAISON KORA</strong>, design and
+                personal styling happen under one roof. Our patternmakers draft
+                garments exclusively for your measurements while our stylists
+                curate proportions, accessories, and capsule pairings so every
+                piece works seamlessly across your calendar.
+              </p>
+
+              <div class="grid sm:grid-cols-3 gap-5 pt-4">
+                <div class="bg-white rounded-2xl p-5 border border-blush">
+                  <span class="font-serif text-2xl text-magenta font-semibold"
+                    >01</span
+                  >
+                  <h3 class="text-xl font-semibold text-plum mt-2">
+                    Zero Mass Templates
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Every pattern block is drafted individually around your
+                    proportions and movement.
+                  </p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-blush">
+                  <span class="font-serif text-2xl text-magenta font-semibold"
+                    >02</span
+                  >
+                  <h3 class="text-xl font-semibold text-plum mt-2">
+                    Tactile Textiles
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Hand-selected raw silks, breathable linens, structured
+                    crepes, and artisan weaves.
+                  </p>
+                </div>
+                <div class="bg-white rounded-2xl p-5 border border-blush">
+                  <span class="font-serif text-2xl text-magenta font-semibold"
+                    >03</span
+                  >
+                  <h3 class="text-xl font-semibold text-plum mt-2">
+                    Complete Lookbooks
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Receive a digital lookbook showing exactly how to style each
+                    garment multiple ways.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Services Section -->
+      <section id="services" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="max-w-2xl mx-auto text-center space-y-4 fade-in-up">
+            <p
+              class="text-xs uppercase tracking-[0.26em] text-magenta font-semibold"
+            >
+              Bespoke Atelier Services
+            </p>
+            <h2 class="text-4xl sm:text-5xl font-semibold text-plum">
+              Tailored Craft &amp; Curated Styling
+            </h2>
+            <p class="text-mauve text-base sm:text-lg">
+              Select a discipline below to explore how our designers and
+              stylists collaborate with you.
+            </p>
+          </div>
+
+          <!-- Interactive Service Tabs -->
+          <div
+            class="flex flex-wrap justify-center gap-3 mt-10 fade-in-up"
+            role="tablist"
+            aria-label="Maison Kora Services"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-service="bespoke"
+              class="service-tab px-6 py-3 rounded-full text-xs uppercase tracking-[0.18em] font-semibold bg-magenta text-white shadow-sm transition-all"
+            >
+              Bespoke Garment Design
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-service="wardrobe"
+              class="service-tab px-6 py-3 rounded-full text-xs uppercase tracking-[0.18em] font-semibold bg-white text-plum border border-blush hover:border-magenta transition-all"
+            >
+              Personal Wardrobe Styling
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-service="event"
+              class="service-tab px-6 py-3 rounded-full text-xs uppercase tracking-[0.18em] font-semibold bg-white text-plum border border-blush hover:border-magenta transition-all"
+            >
+              Event &amp; Red-Carpet Styling
+            </button>
+          </div>
+
+          <!-- Dynamic Service Panel -->
+          <div
+            id="servicePanel"
+            class="mt-12 bg-white rounded-[2rem] border border-blush p-8 sm:p-12 shadow-card fade-in-up"
+          >
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+              <div class="lg:col-span-7 space-y-6">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span
+                    id="srvTag"
+                    class="px-3.5 py-1 rounded-full bg-pastel text-berry text-xs uppercase tracking-[0.2em] font-semibold"
+                    >Signature Couture &amp; Ready-to-Order</span
+                  >
+                  <span id="srvTimeline" class="text-xs text-mauve font-medium"
+                    >Timeline: 2 &ndash; 4 Weeks</span
+                  >
+                </div>
+
+                <h3
+                  id="srvTitle"
+                  class="text-3xl sm:text-4xl font-semibold text-plum"
+                >
+                  Bespoke Garment Design &amp; Custom Tailoring
+                </h3>
+
+                <p id="srvDesc" class="text-mauve text-base leading-relaxed">
+                  From architectural power suiting and fluid silk dresses to
+                  modern occasion wear, we sketch, drape, and construct
+                  one-of-a-kind garments engineered specifically for your exact
+                  measurements and color palette.
+                </p>
+
+                <ul
+                  id="srvFeatures"
+                  class="grid sm:grid-cols-2 gap-3.5 pt-2 text-sm text-plum"
+                >
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-magenta font-bold">&#10003;</span>
+                    <span
+                      >1-on-1 silhouette sketching &amp; fabric swatch
+                      curation</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-magenta font-bold">&#10003;</span>
+                    <span
+                      >24-point anatomical measurement &amp; muslin toile
+                      fitting</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-magenta font-bold">&#10003;</span>
+                    <span
+                      >Hand-finished French seams &amp; custom lining
+                      options</span
+                    >
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="text-magenta font-bold">&#10003;</span>
+                    <span>Complimentary post-delivery micro-alterations</span>
+                  </li>
+                </ul>
+
+                <div
+                  class="pt-4 flex flex-wrap items-center justify-between gap-4 border-t border-blush"
+                >
+                  <div>
+                    <span
+                      class="block text-xs uppercase tracking-[0.18em] text-mauve"
+                      >Starting Investment</span
+                    >
+                    <span
+                      id="srvPrice"
+                      class="font-serif text-2xl font-semibold text-plum"
+                      >From &#8358;145,000 / $180</span
+                    >
+                  </div>
+                  <button
+                    type="button"
+                    id="srvBookBtn"
+                    data-service-name="Bespoke Garment Design"
+                    class="px-7 py-3.5 rounded-full bg-plum text-petal text-xs uppercase tracking-[0.2em] font-semibold hover:bg-magenta transition-colors"
+                  >
+                    Book This Service &rarr;
+                  </button>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5">
+                <div
+                  class="aspect-[4/4] rounded-[1.5rem] overflow-hidden bg-pastel border border-blush"
+                >
+                  <img
+                    id="srvImg"
+                    src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85"
+                    alt="Bespoke Garment Design at Maison Kora"
+                    class="w-full h-full object-cover transition-all duration-500"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Lookbook Section -->
+      <section
+        id="lookbook"
+        class="py-20 lg:py-28 bg-pastel/75 border-y border-blush"
+      >
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between gap-6 fade-in-up"
+          >
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.26em] text-magenta font-semibold"
+              >
+                Styled &amp; Constructed In-House
+              </p>
+              <h2 class="text-4xl sm:text-5xl font-semibold text-plum mt-2">
+                The Curated Lookbook
+              </h2>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div
+              class="flex flex-wrap gap-2.5"
+              role="group"
+              aria-label="Filter Lookbook"
+            >
+              <button
+                type="button"
+                data-filter="all"
+                class="filter-btn active px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.16em] font-semibold bg-plum text-petal transition-all"
+              >
+                All Looks
+              </button>
+              <button
+                type="button"
+                data-filter="tailoring"
+                class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.16em] font-semibold bg-white text-plum border border-blush hover:border-magenta transition-all"
+              >
+                Custom Tailoring
+              </button>
+              <button
+                type="button"
+                data-filter="everyday"
+                class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.16em] font-semibold bg-white text-plum border border-blush hover:border-magenta transition-all"
+              >
+                Everyday Chic
+              </button>
+              <button
+                type="button"
+                data-filter="evening"
+                class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.16em] font-semibold bg-white text-plum border border-blush hover:border-magenta transition-all"
+              >
+                Evening &amp; Event
+              </button>
+            </div>
+          </div>
+
+          <!-- Lookbook Grid -->
+          <div
+            id="lookbookGrid"
+            class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12"
+          >
+            <!-- Look 1 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="tailoring"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85"
+                  alt="The Amina Sculpted Blazer Set"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Custom Tailoring</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Amina Sculpted Blazer Set
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Double-breasted rosewood wool-crepe blazer paired with
+                    high-waisted wide trousers.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Amina Sculpted Blazer Set"
+                  data-category="Custom Tailoring"
+                  data-fabric="100% Italian Virgin Wool-Crepe with Rose Silk Charmeuse Lining"
+                  data-notes="Styled with sculptural gold ear cuffs, pointed-toe slingbacks, and a structured mini top-handle bag for executive boardrooms or gallery openings."
+                  data-img="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+
+            <!-- Look 2 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="evening"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85"
+                  alt="The Solange Draped Silk Gown"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Evening &amp; Event</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Solange Draped Silk Gown
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Bias-cut liquid satin column dress with hand-pleated
+                    asymmetrical shoulder drape.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Solange Draped Silk Gown"
+                  data-category="Evening & Event"
+                  data-fabric="Heavyweight Mulberry Silk Satin with Internal Corsetry"
+                  data-notes="Designed with hidden boning for effortless posture without sacrificing fluidity. Styled with swept-up hair and delicate crystal drop earrings."
+                  data-img="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+
+            <!-- Look 3 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="everyday"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85"
+                  alt="The Zuri Linen Resort Co-ord"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Everyday Chic</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Zuri Linen Resort Co-ord
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Relaxed cropped wrap shirt and pleated midi skirt tailored
+                    in breathable organic flax.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Zuri Linen Resort Co-ord"
+                  data-category="Everyday Chic"
+                  data-fabric="100% Organic Stone-Washed Belgian Linen"
+                  data-notes="Built as a modular capsule duo—wear together for brunch or pair the wrap blouse with raw denim and leather slides."
+                  data-img="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+
+            <!-- Look 4 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="tailoring"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85"
+                  alt="The Kora Architectural Coat Dress"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Custom Tailoring</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Kora Architectural Coat Dress
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Cinched waist midi coat dress featuring horn buttons and
+                    structured peak lapels.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Kora Architectural Coat Dress"
+                  data-category="Custom Tailoring"
+                  data-fabric="Structured Cotton-Silk Faille"
+                  data-notes="Transitions seamlessly from keynote speaking engagements to evening cocktail receptions with a quick swap from loafers to heeled mules."
+                  data-img="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+
+            <!-- Look 5 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="evening"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=900&q=85"
+                  alt="The Velvet & Organza Opera Ensemble"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Evening &amp; Event</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Organza Sleeve Opera Ensemble
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Fitted bodice paired with voluminous translucent silk
+                    organza lantern sleeves.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Organza Sleeve Opera Ensemble"
+                  data-category="Evening & Event"
+                  data-fabric="Silk Taffeta & Crisp French Silk Organza"
+                  data-notes="Custom-dyed to complement your skin undertone. Styled with minimal metallic clutch and sleek low bun."
+                  data-img="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+
+            <!-- Look 6 -->
+            <article
+              class="look-card group bg-white rounded-[1.75rem] border border-blush overflow-hidden shadow-card flex flex-col fade-in-up"
+              data-category="everyday"
+            >
+              <div class="relative aspect-[4/5] overflow-hidden bg-pastel">
+                <img
+                  src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85"
+                  alt="The Weekend Gallery Capsule"
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[11px] uppercase tracking-[0.18em] text-berry font-semibold"
+                  >Everyday Chic</span
+                >
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <h3 class="text-2xl font-semibold text-plum">
+                    The Weekend Gallery Capsule
+                  </h3>
+                  <p class="text-sm text-mauve mt-1.5 leading-relaxed">
+                    Softly tailored trench vest layered over a ribbed knit tank
+                    and fluid culottes.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  class="quick-view-btn w-full py-3 rounded-full bg-petal text-plum border border-blush text-xs uppercase tracking-[0.18em] font-semibold hover:bg-magenta hover:text-white hover:border-magenta transition-all"
+                  data-title="The Weekend Gallery Capsule"
+                  data-category="Everyday Chic"
+                  data-fabric="Brushed Tencel Twill & Fine Merino Knit"
+                  data-notes="Curated for effortless weekend travel—wrinkle-resistant, breathable, and styled with tortoiseshell frames."
+                  data-img="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85"
+                >
+                  Inspect Styling Notes
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Step Client Journey -->
+      <section id="process" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div class="max-w-2xl mx-auto text-center space-y-4 fade-in-up">
+            <p
+              class="text-xs uppercase tracking-[0.26em] text-magenta font-semibold"
+            >
+              How We Work Together
+            </p>
+            <h2 class="text-4xl sm:text-5xl font-semibold text-plum">
+              From Sketch to Styled Delivery
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-8 mt-14">
+            <div
+              class="bg-white rounded-[1.75rem] p-8 border border-blush shadow-card relative fade-in-up"
+            >
+              <span
+                class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-pastel text-magenta font-serif text-2xl font-semibold"
+                >01</span
+              >
+              <h3 class="text-2xl font-semibold text-plum mt-6">
+                Style &amp; Silhouette Discovery
+              </h3>
+              <p class="text-sm sm:text-base text-mauve mt-3 leading-relaxed">
+                Meet in-studio in Lagos or Ibadan—or connect via HD video—to
+                review your wardrobe goals, lifestyle rhythm, color palette, and
+                exact measurements.
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-[1.75rem] p-8 border border-blush shadow-card relative fade-in-up"
+            >
+              <span
+                class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-pastel text-magenta font-serif text-2xl font-semibold"
+                >02</span
+              >
+              <h3 class="text-2xl font-semibold text-plum mt-6">
+                Pattern Drafting &amp; Fittings
+              </h3>
+              <p class="text-sm sm:text-base text-mauve mt-3 leading-relaxed">
+                Our atelier drafts your custom pattern, sources your approved
+                fabrics, and conducts precision fittings so every seam drapes
+                effortlessly.
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-[1.75rem] p-8 border border-blush shadow-card relative fade-in-up"
+            >
+              <span
+                class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-pastel text-magenta font-serif text-2xl font-semibold"
+                >03</span
+              >
+              <h3 class="text-2xl font-semibold text-plum mt-6">
+                Final Styling &amp; Digital Lookbook
+              </h3>
+              <p class="text-sm sm:text-base text-mauve mt-3 leading-relaxed">
+                Your garments arrive pressed in breathable garment bags
+                alongside a personalized digital lookbook pairing each piece
+                with shoes and accessories.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Client Stories / Testimonials -->
+      <section id="stories" class="py-20 lg:py-24 bg-plum text-petal">
+        <div
+          class="max-w-5xl mx-auto px-6 lg:px-10 text-center space-y-8 fade-in-up"
+        >
+          <p
+            class="text-xs uppercase tracking-[0.28em] text-blush font-semibold"
+          >
+            Client Reflections
+          </p>
+
+          <blockquote
+            id="quoteText"
+            class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] italic leading-snug text-white"
+          >
+            &ldquo;MAISON KORA completely transformed how I dress for work and
+            travel. Every blazer and dress fits like a second skin, and my
+            digital lookbook saves me twenty minutes every morning.&rdquo;
+          </blockquote>
+
+          <div>
+            <p
+              id="quoteAuthor"
+              class="text-sm uppercase tracking-[0.2em] text-blush font-semibold"
+            >
+              Dr. Toluwalase Adeyemi
+            </p>
+            <p id="quoteRole" class="text-xs text-petal/75 mt-1">
+              Founder &amp; Creative Director &bull; Lagos
+            </p>
+          </div>
+
+          <div class="flex items-center justify-center gap-4 pt-2">
+            <button
+              type="button"
+              id="prevStory"
+              aria-label="Previous Client Story"
+              class="w-11 h-11 rounded-full border border-blush/30 flex items-center justify-center text-petal hover:bg-magenta hover:border-magenta transition-colors"
+            >
+              &larr;
+            </button>
+            <button
+              type="button"
+              id="nextStory"
+              aria-label="Next Client Story"
+              class="w-11 h-11 rounded-full border border-blush/30 flex items-center justify-center text-petal hover:bg-magenta hover:border-magenta transition-colors"
+            >
+              &rarr;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consultation Booking Section -->
+      <section id="book" class="py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+          <div
+            class="bg-white rounded-[2.25rem] border border-blush shadow-editorial overflow-hidden grid lg:grid-cols-12 fade-in-up"
+          >
+            <!-- Left Studio Info -->
+            <div
+              class="lg:col-span-5 bg-pastel p-8 sm:p-12 flex flex-col justify-between space-y-8 border-b lg:border-b-0 lg:border-r border-blush"
+            >
+              <div class="space-y-4">
+                <p
+                  class="text-xs uppercase tracking-[0.26em] text-magenta font-semibold"
+                >
+                  Private Appointments
+                </p>
+                <h2 class="text-4xl font-semibold text-plum leading-tight">
+                  Begin Your Bespoke Wardrobe Journey
+                </h2>
+                <p class="text-sm sm:text-base text-mauve leading-relaxed">
+                  Reserve a private in-studio fitting or virtual styling
+                  session. Our lead stylist will prepare moodboards and fabric
+                  swatches ahead of your appointment.
+                </p>
+              </div>
+
+              <div class="space-y-5 text-sm">
+                <div>
+                  <p
+                    class="text-xs uppercase tracking-[0.2em] text-berry font-semibold"
+                  >
+                    Lagos Flagship Atelier
+                  </p>
+                  <p class="text-plum mt-1">
+                    14 Adeola Odeku Street, Victoria Island, Lagos
+                  </p>
+                </div>
+                <div>
+                  <p
+                    class="text-xs uppercase tracking-[0.2em] text-berry font-semibold"
+                  >
+                    Ibadan Private Salon
+                  </p>
+                  <p class="text-plum mt-1">
+                    22 Awolowo Avenue, Old Bodija, Ibadan
+                  </p>
+                </div>
+                <div>
+                  <p
+                    class="text-xs uppercase tracking-[0.2em] text-berry font-semibold"
+                  >
+                    Direct Concierge
+                  </p>
+                  <p class="text-plum mt-1">
+                    concierge@maisonkora.com &bull; +234 (0) 809 555 0194
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Booking Form -->
+            <div class="lg:col-span-7 p-8 sm:p-12">
+              <form id="bookingForm" class="space-y-6" novalidate>
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      for="clientName"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Full Name *</label
+                    >
+                    <input
+                      type="text"
+                      id="clientName"
+                      name="clientName"
+                      required
+                      placeholder="e.g., Amara Okafor"
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum placeholder-mauve/50 focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="clientEmail"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Email Address *</label
+                    >
+                    <input
+                      type="email"
+                      id="clientEmail"
+                      name="clientEmail"
+                      required
+                      placeholder="amara@example.com"
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum placeholder-mauve/50 focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      for="serviceSelect"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Desired Service *</label
+                    >
+                    <select
+                      id="serviceSelect"
+                      name="serviceSelect"
+                      required
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    >
+                      <option value="Bespoke Garment Design">
+                        Bespoke Garment Design
+                      </option>
+                      <option value="Personal Wardrobe Styling">
+                        Personal Wardrobe Styling
+                      </option>
+                      <option value="Event & Red-Carpet Styling">
+                        Event &amp; Red-Carpet Styling
+                      </option>
+                      <option value="Full Capsule Design + Styling">
+                        Full Capsule Design + Styling
+                      </option>
+                    </select>
+                  </div>
+                  <div>
+                    <label
+                      for="locationSelect"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Consultation Format *</label
+                    >
+                    <select
+                      id="locationSelect"
+                      name="locationSelect"
+                      required
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    >
+                      <option value="Victoria Island Studio (Lagos)">
+                        Victoria Island Studio (Lagos)
+                      </option>
+                      <option value="Old Bodija Salon (Ibadan)">
+                        Old Bodija Salon (Ibadan)
+                      </option>
+                      <option value="Virtual HD Video Consultation">
+                        Virtual HD Video Consultation
+                      </option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <div>
+                    <label
+                      for="preferredDate"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Preferred Date *</label
+                    >
+                    <input
+                      type="date"
+                      id="preferredDate"
+                      name="preferredDate"
+                      required
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="occasionInput"
+                      class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                      >Occasion or Wardrobe Focus</label
+                    >
+                    <input
+                      type="text"
+                      id="occasionInput"
+                      name="occasionInput"
+                      placeholder="e.g., Executive capsule, wedding guest, gala"
+                      class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum placeholder-mauve/50 focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    for="styleNotes"
+                    class="block text-xs uppercase tracking-[0.16em] text-plum font-semibold mb-2"
+                    >Style Notes &amp; Preferences</label
+                  >
+                  <textarea
+                    id="styleNotes"
+                    name="styleNotes"
+                    rows="3"
+                    placeholder="Tell us about silhouettes you love, fabrics you prefer, or timeline goals..."
+                    class="w-full px-4 py-3.5 rounded-xl bg-petal/60 border border-blush text-plum placeholder-mauve/50 focus:outline-none focus:border-magenta focus:bg-white transition-colors"
+                  ></textarea>
+                </div>
+
+                <p
+                  id="formError"
+                  class="hidden text-sm text-berry font-medium"
+                  role="alert"
+                ></p>
+
+                <button
+                  type="submit"
+                  class="w-full py-4 rounded-full bg-magenta text-white text-xs uppercase tracking-[0.22em] font-semibold hover:bg-berry transition-all shadow-card"
+                >
+                  Confirm Consultation Request
+                </button>
+              </form>
+
+              <!-- Confirmation State -->
+              <div
+                id="bookingConfirmation"
+                class="hidden text-center py-10 space-y-5"
+              >
+                <div
+                  class="w-16 h-16 rounded-full bg-pastel text-magenta flex items-center justify-center mx-auto text-2xl font-bold"
+                >
+                  &#10003;
+                </div>
+                <h3 class="text-3xl font-semibold text-plum">
+                  Consultation Reserved
+                </h3>
+                <p
+                  id="confirmationSummary"
+                  class="text-mauve max-w-md mx-auto leading-relaxed"
+                ></p>
+                <button
+                  type="button"
+                  id="resetBookingBtn"
+                  class="px-6 py-3 rounded-full border border-blush text-xs uppercase tracking-[0.18em] text-plum font-semibold hover:border-magenta"
+                >
+                  Book Another Appointment
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pastel border-t border-blush pt-16 pb-12">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid md:grid-cols-12 gap-10 pb-12 border-b border-blush">
+          <div class="md:col-span-5 space-y-4">
+            <span
+              class="font-serif text-2xl tracking-[0.18em] font-semibold text-plum"
+              >MAISON KORA</span
+            >
+            <p class="text-sm text-mauve max-w-sm leading-relaxed">
+              Bespoke garment design and personal styling house dedicated to
+              architectural tailoring, tactile textiles, and effortless
+              confidence.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 space-y-3 text-sm">
+            <p
+              class="text-xs uppercase tracking-[0.2em] text-plum font-semibold"
+            >
+              Navigation
+            </p>
+            <ul class="space-y-2 text-mauve">
+              <li>
+                <a href="#philosophy" class="hover:text-magenta"
+                  >Design Philosophy</a
+                >
+              </li>
+              <li>
+                <a href="#services" class="hover:text-magenta"
+                  >Bespoke Services</a
+                >
+              </li>
+              <li>
+                <a href="#lookbook" class="hover:text-magenta"
+                  >Curated Lookbook</a
+                >
+              </li>
+              <li>
+                <a href="#book" class="hover:text-magenta">Book Consultation</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4 space-y-3">
+            <p
+              class="text-xs uppercase tracking-[0.2em] text-plum font-semibold"
+            >
+              The Private Style Dispatch
+            </p>
+            <p class="text-sm text-mauve">
+              Seasonal textile arrivals, capsule styling notes, and private
+              trunk show invitations.
+            </p>
+            <form id="newsletterForm" class="flex gap-2 pt-1">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                required
+                placeholder="Enter your email"
+                class="flex-1 px-4 py-2.5 rounded-full bg-white border border-blush text-sm text-plum focus:outline-none focus:border-magenta"
+              />
+              <button
+                type="submit"
+                class="px-5 py-2.5 rounded-full bg-plum text-petal text-xs uppercase tracking-[0.16em] font-semibold hover:bg-magenta transition-colors"
+              >
+                Join
+              </button>
+            </form>
+            <p
+              id="newsletterMsg"
+              class="hidden text-xs text-berry font-medium"
+            ></p>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-mauve"
+        >
+          <p>
+            &copy; 2026 MAISON KORA Design &amp; Styling Atelier. All rights
+            reserved.
+          </p>
+          <div class="flex items-center gap-6">
+            <a href="#book" class="hover:text-magenta">Instagram</a>
+            <a href="#book" class="hover:text-magenta">Pinterest</a>
+            <a href="#book" class="hover:text-magenta">Private Client Care</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lookbook Quick-View Modal -->
+    <div
+      id="lookModal"
+      class="hidden fixed inset-0 z-50 bg-plum/60 backdrop-blur-sm flex items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div
+        class="bg-white rounded-[2rem] border border-blush max-w-3xl w-full overflow-hidden shadow-editorial grid md:grid-cols-12 relative"
+      >
+        <button
+          type="button"
+          id="closeModalBtn"
+          aria-label="Close modal"
+          class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-petal text-plum hover:bg-magenta hover:text-white flex items-center justify-center font-bold transition-colors"
+        >
+          &times;
+        </button>
+        <div class="md:col-span-6 bg-pastel aspect-[4/5] md:aspect-auto">
+          <img id="modalImg" src="" alt="" class="w-full h-full object-cover" />
+        </div>
+        <div
+          class="md:col-span-6 p-7 sm:p-9 flex flex-col justify-between space-y-6"
+        >
+          <div class="space-y-4">
+            <span
+              id="modalCategory"
+              class="inline-block px-3.5 py-1 rounded-full bg-pastel text-berry text-xs uppercase tracking-[0.18em] font-semibold"
+            ></span>
+            <h3
+              id="modalTitle"
+              class="text-3xl font-semibold text-plum leading-tight"
+            ></h3>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.18em] text-magenta font-semibold"
+              >
+                Textile &amp; Construction
+              </p>
+              <p id="modalFabric" class="text-sm text-plum mt-1"></p>
+            </div>
+            <div>
+              <p
+                class="text-xs uppercase tracking-[0.18em] text-magenta font-semibold"
+              >
+                Stylist Pairing Notes
+              </p>
+              <p
+                id="modalNotes"
+                class="text-sm text-mauve mt-1 leading-relaxed"
+              ></p>
+            </div>
+          </div>
+          <button
+            type="button"
+            id="requestLookBtn"
+            class="w-full py-3.5 rounded-full bg-magenta text-white text-xs uppercase tracking-[0.2em] font-semibold hover:bg-berry transition-colors"
+          >
+            Request Similar Look
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
